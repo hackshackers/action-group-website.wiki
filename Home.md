@@ -4,6 +4,7 @@ _Centralized listing of all Hacks Hackers resources around the web. Links to doc
 * http://www.meetup.com/pro/hackshackers/
 * http://hackshackers.com
 * http://connect.hackshackers.com
+* http://bit.ly/HHnewsletter
 
 **Twitter:**
 * http://twitter.com/HacksHackers
