@@ -5,7 +5,6 @@ _add ideas and features you think the website should include_
 
 **Programing:**
 * Idea bank for events
-* Resource guides on basics
 * Chapter Starter kit?
 
 **Connecting:**
