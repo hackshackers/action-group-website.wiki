@@ -1,5 +1,3 @@
-Welcome to the action-group-website wiki!
-
 _Centralized listing of all Hacks Hackers resources around the web. Links to docs, websites e.g. Feel this would be a good start to catalog all of our assets._
 
 **On the Web**
