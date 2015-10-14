@@ -1,7 +1,7 @@
 _add ideas and features you think the website should include_
 
 **Transparency:**
-* Have all meetings / call minutes be publicly available (Wiki?)
+* Have all meetings / call minutes be publicly available - https://github.com/ether/etherpad-lite was proposed by Samantha
 
 **Programing:**
 * Idea bank for events
