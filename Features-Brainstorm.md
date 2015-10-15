@@ -11,6 +11,7 @@ _add ideas and features you think the website should include_
 * Universal Calender of events (RSS, XML, iCal)
 * System to track members from meetup groups
 * Chapter pages? (pages with chapter info + social media items)
+* Transition Hostgator Email groups to Google Apps.
 
 **Branding:**
 * Logos (.ai, .psd)
